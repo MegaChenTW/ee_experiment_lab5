@@ -1,0 +1,117 @@
+{
+	"partitions" : [
+		{
+			"name" : "Top",
+			"pins" : [
+				{
+					"name" : "ale",
+					"strict" : false
+				},
+				{
+					"name" : "start",
+					"strict" : false
+				},
+				{
+					"name" : "clock",
+					"strict" : false
+				},
+				{
+					"name" : "led_seg0[6]",
+					"strict" : false
+				},
+				{
+					"name" : "led_seg0[5]",
+					"strict" : false
+				},
+				{
+					"name" : "led_seg0[4]",
+					"strict" : false
+				},
+				{
+					"name" : "led_seg0[3]",
+					"strict" : false
+				},
+				{
+					"name" : "led_seg0[2]",
+					"strict" : false
+				},
+				{
+					"name" : "led_seg0[1]",
+					"strict" : false
+				},
+				{
+					"name" : "led_seg0[0]",
+					"strict" : false
+				},
+				{
+					"name" : "led_seg1[6]",
+					"strict" : false
+				},
+				{
+					"name" : "led_seg1[5]",
+					"strict" : false
+				},
+				{
+					"name" : "led_seg1[4]",
+					"strict" : false
+				},
+				{
+					"name" : "led_seg1[3]",
+					"strict" : false
+				},
+				{
+					"name" : "led_seg1[2]",
+					"strict" : false
+				},
+				{
+					"name" : "led_seg1[1]",
+					"strict" : false
+				},
+				{
+					"name" : "led_seg1[0]",
+					"strict" : false
+				},
+				{
+					"name" : "clk_main",
+					"strict" : false
+				},
+				{
+					"name" : "eoc",
+					"strict" : false
+				},
+				{
+					"name" : "ADC_in[0]",
+					"strict" : false
+				},
+				{
+					"name" : "ADC_in[1]",
+					"strict" : false
+				},
+				{
+					"name" : "ADC_in[2]",
+					"strict" : false
+				},
+				{
+					"name" : "ADC_in[3]",
+					"strict" : false
+				},
+				{
+					"name" : "ADC_in[4]",
+					"strict" : false
+				},
+				{
+					"name" : "ADC_in[5]",
+					"strict" : false
+				},
+				{
+					"name" : "ADC_in[6]",
+					"strict" : false
+				},
+				{
+					"name" : "ADC_in[7]",
+					"strict" : false
+				}
+			]
+		}
+	]
+}

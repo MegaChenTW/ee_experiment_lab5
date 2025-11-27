@@ -1,0 +1,10 @@
+module led_decoder(din,dout);            
+input [7:0] din;                          \\輸入為8位元din
+output [5:0] dout;                        \\輸出為6位元dout
+reg [5:0] dout;
+always @ (din)                             \\在din動作
+	begin
+		dout <= (183 - din) >> 1; \\輸出dout為din與183相差右移ㄧ位
+		
+	end
+endmodule
